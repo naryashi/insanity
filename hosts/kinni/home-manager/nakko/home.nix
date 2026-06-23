@@ -3,13 +3,12 @@
 }:
 
 {
-
   imports = [
 
     #DESKTOP
-    #./modules/desktop/gnome/extensions.nix
-    #./modules/desktop/gnome/settings.nix
-    # ./modules/desktop/niri/default.nix
+    ./modules/desktop/gnome/extensions.nix
+    ./modules/desktop/gnome/settings.nix
+    ./modules/desktop/niri/default.nix
 
     #DEV
     ./modules/dev/editors/zed/zed.nix
@@ -32,7 +31,7 @@
     ./modules/settings/programs/others.nix
 
     #SETTINGS
-    ./modules/settings/fastfetch.nix
+    ./modules/settings/fastfetch/fastfetch.nix
 
   ];
 
