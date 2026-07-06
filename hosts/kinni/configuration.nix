@@ -10,25 +10,21 @@
     ./desktop/niri/default.nix
     ./desktop/gnome/settings/default.nix
     #./desktop/plasma/settings/default.nix
-    ./dev/default.nix
-    ./dev/libraries.nix
+    #./dev/container.nix
+    #./dev/libraries.nix
     ./modules/programs/appimage.nix
     ./modules/programs/default.nix
     ./modules/programs/services.nix
     ./modules/system/settings.nix
     ./packages/default.nix
     ./packages/settings.nix
-    ./profiles/powersave.nix
+    #./profiles/powersave.nix
   ];
 
   nix.settings.experimental-features = [
     "nix-command"
     "flakes"
   ];
-
-  nix.extraOptions = ''
-    experimental-features = nix-command flakes
-  '';
 
   systemd.services.fwupd-refresh = {
     enable = false;
