@@ -25,7 +25,6 @@
     tree
     wget
     unzip
-    alacritty
     onefetch
 
     #fonts
@@ -33,5 +32,23 @@
     nerd-fonts.symbols-only
     nerd-fonts.victor-mono
 
+    #games
+    gamemode
+    steam
+    steam-run
+    heroic
+    gpu-screen-recorder-gtk
+
+    #editors
+
+    #zed-editor
+    helix
+    vscode
+    jetbrains.pycharm
+    jetbrains.idea
+    jetbrains.rust-rover
+    jetbrains.webstorm
+
   ];
+
 }
