@@ -14,14 +14,14 @@
     consoleMode = "keep";
     memtest86.enable = false;
     configurationLimit = 5;
-};
+  };
   boot.loader.efi.canTouchEfiVariables = true;
   boot.initrd.kernelModules = [ "amdgpu" ];
   boot.kernelParams = [
     "amd_pstate=active"
   ];
   boot.kernel.sysctl = {
-    "vm.swappiness" = 30;
+    "vm.swappiness" = 70;
   };
 
 }
