@@ -18,6 +18,7 @@
     nh
     tlp
     home-manager
+    opentabletdriver
   ];
 
   programs = {
