@@ -17,8 +17,6 @@
       off = "shutdown now";
       upd-all = "nh os switch -u && nh home switch -u";
       os = "echo 'NixOS'";
-      #games`
-      osu-wine = "steam-run osu-wine";
 
       #formatter test
       fmt-test = "find . -name '*.nix' -type f";

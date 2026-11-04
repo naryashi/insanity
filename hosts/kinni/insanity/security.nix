@@ -1,8 +1,14 @@
 {
+  modulesPath,  
   pkgs,
   lib,
   ...
-}: {
+}:
+{
+  imports = [
+    "${modulesPath}/profiles/hardened.nix"
+  ];
+
   /*
   security.apparmor = lib.mkDefault {
     enable = true;
@@ -17,8 +23,19 @@
     apparmor-bin-utils
   ];
   */
+  #kernel security
   security.protectKernelImage = true;
-  
+  security.lockKernelModules = true;
+
+  # Ignore outgoing ICMP redirects (this is ipv4 only)
+  boot.kernel.sysctl."net.ipv4.conf.all.send_redirects" = mkDefault false;
+  boot.kernel.sysctl."net.ipv4.conf.default.send_redirects" = mkDefault false;
+
+  # Disable bpf() JIT (to eliminate spray attacks)
+  boot.kernel.sysctl."net.core.bpf_jit_enable" = mkDefault false;
+
+  # Disable ftrace debugging
+  boot.kernel.sysctl."kernel.ftrace_enabled" = mkDefault false;
   #NETWORK
   networking.hostName = "kinni"; # Define hostname.
 

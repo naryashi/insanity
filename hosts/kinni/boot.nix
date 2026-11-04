@@ -24,7 +24,14 @@
   };
 
   boot.loader.efi.canTouchEfiVariables = true;
-  boot.initrd.kernelModules = ["amdgpu" "uinput"];
+  boot.initrd.kernelModules = [
+  # USB
+  "usb_storage" "uinput" "usbhid" "usbserial"
+  # DVD
+  #"udf" "iso9660"
+  # GPU
+  "amdgpu" 
+  ];
   boot.kernelParams = [
     "amd_pstate=active"
   ];

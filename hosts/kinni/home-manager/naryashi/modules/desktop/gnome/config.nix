@@ -1,11 +1,9 @@
 {pkgs, ...}: {
   home.packages = with pkgs; [
     #extensions
-    gnomeExtensions.aurora-shell
     gnomeExtensions.vitals
     gnomeExtensions.just-perfection
-    catppuccin-gtk
-    catppuccin
+    gnomeExtensions.blur-my-shell
 
     #others
     ptyxis
