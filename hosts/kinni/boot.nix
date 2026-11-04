@@ -24,11 +24,31 @@
   };
 
   boot.loader.efi.canTouchEfiVariables = true;
-  boot.initrd.kernelModules = ["amdgpu"];
+  boot.initrd.kernelModules = ["amdgpu" "uinput"];
   boot.kernelParams = [
     "amd_pstate=active"
   ];
   boot.kernel.sysctl = {
-    "vm.swappiness" = 40;
+    "vm.swappiness" = 60;
   };
+
+  boot.blacklistedKernelModules = [
+  # Obscure network protocols
+  "ax25" "netrom" "rose"
+
+  # Old or rare or insufficiently audited filesystems
+  "adfs" "affs"
+  "bfs" "befs"
+  "cramfs"
+  "efs" "erofs" "exofs"
+  "freevxfs" "f2fs"
+  "hfs" "hpfs"
+  "jfs"
+  "minix"
+  "nilfs2"
+  "omfs"
+  "qnx4" "qnx6"
+  "sysv"
+  "ufs"
+  ];
 }

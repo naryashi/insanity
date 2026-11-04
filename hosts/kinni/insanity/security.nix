@@ -17,7 +17,8 @@
     apparmor-bin-utils
   ];
   */
-
+  security.protectKernelImage = true;
+  
   #NETWORK
   networking.hostName = "kinni"; # Define hostname.
 
