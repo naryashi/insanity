@@ -16,6 +16,7 @@
   #generic software
   # To disable it temporarily use
   # unset NIX_LD
+	/*
   programs.nix-ld = {
     enable = true;
     libraries = with pkgs; [
@@ -103,4 +104,5 @@
       gmp
     ];
   };
+	*/
 }

@@ -3,7 +3,7 @@
   # the desktop session and normal internet access working.
 
   security.protectKernelImage = true;
-  security.lockKernelModules = true;
+  security.lockKernelModules = false;
 
   boot.kernel.sysctl = {
     # Kernel information and memory protections.
