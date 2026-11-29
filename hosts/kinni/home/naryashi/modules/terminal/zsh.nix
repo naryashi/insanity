@@ -1,4 +1,4 @@
-{...}: {
+{ ... }: {
   # Zsh shell with completion, autosuggestions and syntax highlighting.
   programs.zsh = {
     enable = true;
@@ -17,7 +17,8 @@
       # system
       off = "shutdown now";
       upd-all = "nh os switch -u && nh home switch -u";
-
+      nx = "sudo nixos-rebuild switch --flake path:/insanity#kinni";
+      nx-test = "sudo nixos-rebuild dry-run --flake path:/insanity#kinni";
       # development
       nix-fmt = "alejandra .";
       nix-check = "nix flake check";
