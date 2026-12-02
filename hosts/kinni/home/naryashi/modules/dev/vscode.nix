@@ -1,4 +1,4 @@
-{pkgs, ...}: {
+{ pkgs, ... }: {
   # Default template for declaring VS Code.
   # Add extensions/settings here, then keep this module imported by ./default.nix.
   programs.vscode = {
@@ -29,17 +29,13 @@
       ];
 
       userSettings = {
-        "editor.fontFamily" = "Fira Code, monospace";
-        "editor.fontLigatures" = true;
         "editor.formatOnSave" = true;
         "editor.minimap.enabled" = false;
         "editor.tabSize" = 2;
         "files.autoSave" = "onFocusChange";
         "telemetry.telemetryLevel" = "off";
-        "terminal.integrated.fontFamily" = "Fira Code, monospace";
-        "workbench.colorTheme" = "Catppuccin Mocha";
-        "workbench.iconTheme" = "material-icon-theme";
 
+        #nix and langs session
         "nix.enableLanguageServer" = true;
         "nix.formatterPath" = "alejandra";
         "nix.serverPath" = "nil";

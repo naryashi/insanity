@@ -1,4 +1,4 @@
-{pkgs, ...}: {
+{ pkgs, ... }: {
   # Boot loader, kernel, initrd modules and boot-time hardening.
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
@@ -8,6 +8,7 @@
     device = "nodev";
     efiSupport = true;
     useOSProber = false;
+    theme = null;
   };
 
   boot.loader.efi.canTouchEfiVariables = true;
